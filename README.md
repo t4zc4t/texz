@@ -1,5 +1,7 @@
 # texz
 
+> No longer maintained. Texz was built for one server and has been retired, so the code stays here as it was.
+
 texz is an all in one Discord bot with a Bungou Stray Dogs theme the whole way through. The server is the Armed Detective Agency, the admin side is the Port Mafia, and Dazai does most of the talking. It runs the server layout and its roles, F1, football and anime bulletins, predictions, levels, yen, profiles, games, interactions, moderation, and keeps track of the game bots people play (OwO, Pokétwo and Shoob) so nobody misses anything.
 
 Nothing needs memorising. Type `tz` or run `/help` and pick a door, or ask in plain words like `tz help money` or `tz help hug`. A typo like `tz rnak` gets a "did you mean `tz rank`" with a button that runs it.
@@ -134,7 +136,7 @@ Slash commands register themselves when they change. It needs Node 24 or newer a
 
 ## Keeping it online
 
-On Windows, double click `tray/texz-tray.vbs` once. A dot appears next to the clock (green online, orange starting, grey off) with a menu to turn it on or off, restart, rebuild, start with Windows, and update from GitHub once a day, rolling back if an update crashes in its first minute. Output goes to `texz.log`. Any always on Linux box with Node works too.
+Any always on machine with Node works: `npm start` and something that restarts it if it stops. Output goes to `texz.log`.
 
 The database is copied to `backups/` every day (last seven kept), errors can go to a channel picked in `/setup` → Logs, the surveillance room logs edited and deleted messages (pictures and files included, a copy kept three days so a restart doesn't lose them), reminders that came due while offline are sent once it's back, and every Sunday the owner gets a short check-up in DMs. `/admin view:backup` saves a server's setup to a file that loads here or on another server.
 

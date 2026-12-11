@@ -8,7 +8,6 @@ backups
 texz.log
 .restarting
 .alive
-tray/settings.json
 .restart
 cache
 scratch
